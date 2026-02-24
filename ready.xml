@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root id="root" log="true">
+    <module id="m1">
+        <name id="n1">CoreSystem</name>
+        <package id="p1">
+            <class id="c1">MainController</class>
+            <class id="c2">Utils</class>
+        </package>
+    </module>
+    <module id="m2">
+        <config id="cfg1">
+            <version id="v1">2.0.1</version>
+            <author id="a1">DevTeam</author>
+        </config>
+    </module>
+</root>

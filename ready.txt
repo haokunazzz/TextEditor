@@ -1,0 +1,5 @@
+Helo world.
+This is a test file for the spell checkr.
+I hope this works well and finds every mistak in the word.
+Please recieved my message.
+The occurence of errors is high.
